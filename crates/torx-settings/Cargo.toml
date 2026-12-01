@@ -1,0 +1,16 @@
+[package]
+name = "torx-settings"
+description = "Torx system settings: a standalone window like KDE's systemsettings, category sidebar with config-backed panes."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "torx-settings"
+path = "src/main.rs"
+
+[dependencies]
+torx-client.workspace = true
+torx-config.workspace = true
+torx-shell.workspace = true
+cosmic-text.workspace = true
