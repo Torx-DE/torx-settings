@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=System Settings
+Exec=torx-settings
+TryExec=torx-settings
+Terminal=false
+Icon=torx-settings
+Comment=Torx system settings
+Categories=System;
+Keywords=torx-settings;
