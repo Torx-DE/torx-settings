@@ -1,0 +1,22 @@
+pkgbase = torx-settings-git
+	pkgdesc = System settings for the Torx Desktop Environment
+	pkgver = 0.1.0.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/Torx-DE/torx-settings
+	arch = x86_64
+	arch = aarch64
+	license = GPL3
+	depends = libxkbcommon
+	depends = wayland
+	depends = noto-fonts
+	makedepends = git
+	makedepends = cargo
+	makedepends = pkgconf
+	provides = torx-settings
+	conflicts = torx-settings
+	source = torx-settings::git+https://github.com/Torx-DE/torx-settings.git
+	source = torx-libs::git+https://github.com/Torx-DE/torx-libs.git
+	sha256sums = SKIP
+	sha256sums = SKIP
+
+pkgname = torx-settings-git
