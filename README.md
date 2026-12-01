@@ -12,4 +12,4 @@ Check out `torx-libs` next to this repo first.
 
     cargo build --release
 
-MIT licensed, see LICENSE.
+GPL-3.0 licensed, see LICENSE.
